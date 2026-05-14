@@ -1,0 +1,1 @@
+export const APP_LOGO_URL = "https://i.pinimg.com/736x/42/9d/63/429d631659a11a9eb666b103d811470a.jpg";
